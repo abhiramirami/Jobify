@@ -1,16 +1,75 @@
-# React + Vite
+# Jobify
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Jobify is a responsive job-search frontend for discovering opportunities and keeping a personal job search organized. It is built with React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Search job listings by keyword, category, employment type, and location.
+- Sort results by date or job title and view detailed job descriptions.
+- Save jobs, track applications and their statuses, and maintain a profile.
+- View saved jobs and application counts from a personal dashboard.
+- Load listings from the [Remotive API](https://remotive.com/); cache results in the browser for six hours and fall back to bundled sample jobs if the service is unavailable.
 
-## React Compiler
+## Getting started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+You’ll need [Node.js](https://nodejs.org/) and npm installed.
 
-## Expanding the ESLint configuration
+1. Clone the repository and open its directory:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   git clone https://github.com/abhiramirami/Jobify.git
+   cd Jobify
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+   Open the local URL printed by Vite in your browser.
+
+## Available scripts
+
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server. |
+| `npm run build` | Create a production build in `dist/`. |
+| `npm run preview` | Preview the production build locally. |
+| `npm run lint` | Run ESLint. |
+
+## Application pages
+
+| Route | Page |
+| --- | --- |
+| `/` | Home and featured jobs |
+| `/jobs` | Searchable and filterable job listings |
+| `/jobs/:id` | Job details and application tracking |
+| `/saved-jobs` | Bookmarked opportunities |
+| `/dashboard` | Job-search overview |
+| `/profile` | Personal and professional profile |
+| `/applications` | Application tracker |
+| `/login` | Login form |
+| `/register` | Registration form |
+
+## Data and current limitations
+
+Saved jobs, profile details, application records, and cached listings are stored in the browser’s `localStorage`; they are not synced to an account or backend. The login and registration pages are UI demonstrations only—authentication is not connected. Sample listings are provided for use when live job data cannot be loaded.
+
+## Project structure
+
+```text
+src/
+  components/  Shared interface components
+  context/     Application context modules
+  data/        Bundled sample job listings
+  pages/       Route-level pages
+  services/    API and job-data handling
+  App.jsx      Routes and shared page layout
+```
