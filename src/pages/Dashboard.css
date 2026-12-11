@@ -1,0 +1,194 @@
+.dashboard-page {
+  min-height: 75vh;
+  padding: 55px 7%;
+  background: #f5f7fb;
+}
+
+.dashboard-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+}
+
+.dashboard-eyebrow,
+.dashboard-section-heading span {
+  color: #3155a6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.dashboard-welcome h1 {
+  margin: 15px 0 10px;
+  color: #172b4d;
+  font-size: 34px;
+}
+
+.dashboard-welcome p {
+  max-width: 550px;
+  color: #718096;
+  line-height: 1.7;
+}
+
+.dashboard-welcome-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 110px;
+  height: 110px;
+  color: #3155a6;
+  background: #edf2ff;
+  border-radius: 20px;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.dashboard-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 13px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.dashboard-stat-card:hover,
+.dashboard-quick-card:hover {
+  transform: translateY(-4px);
+}
+
+.dashboard-stat-icon,
+.dashboard-quick-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+}
+
+.dashboard-stat-icon.blue {
+  color: #3155a6;
+  background: #edf2ff;
+}
+
+.dashboard-stat-icon.purple {
+  color: #7651a8;
+  background: #f3edff;
+}
+
+.dashboard-stat-card p {
+  margin: 0 0 5px;
+  color: #718096;
+  font-size: 14px;
+}
+
+.dashboard-stat-card h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 27px;
+}
+
+.dashboard-stat-arrow {
+  margin-left: auto;
+  color: #718096;
+}
+
+.dashboard-quick-section {
+  margin-top: 45px;
+}
+
+.dashboard-section-heading h2 {
+  margin: 10px 0 22px;
+  color: #172b4d;
+  font-size: 25px;
+}
+
+.dashboard-quick-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.dashboard-quick-card {
+  position: relative;
+  padding: 25px 20px;
+  background: #ffffff;
+  border: 1px solid #e5eaf2;
+  border-radius: 13px;
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.dashboard-quick-icon {
+  margin-bottom: 20px;
+  color: #3155a6;
+  background: #edf2ff;
+}
+
+.dashboard-quick-card h3 {
+  margin: 0 0 8px;
+  color: #172b4d;
+  font-size: 17px;
+}
+
+.dashboard-quick-card p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dashboard-quick-arrow {
+  position: absolute;
+  top: 25px;
+  right: 20px;
+  color: #718096;
+}
+
+@media (max-width: 900px) {
+  .dashboard-quick-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard-page {
+    padding: 35px 5%;
+  }
+
+  .dashboard-welcome {
+    padding: 25px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 26px;
+  }
+
+  .dashboard-welcome-icon {
+    display: none;
+  }
+
+  .dashboard-stats,
+  .dashboard-quick-grid {
+    grid-template-columns: 1fr;
+  }
+}
